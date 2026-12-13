@@ -1,1 +1,1 @@
-ALPHA v1.0.5
+ALPHA v1.0.6
